@@ -5,6 +5,7 @@
 [![Vue 3](https://img.shields.io/badge/Vue-3-4FC08D?logo=vue.js&logoColor=white)](https://vuejs.org)
 [![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9)](https://inertiajs.com)
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![YamLMS Production CI](https://github.com/yampoudel/YAMLMS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yampoudel/YAMLMS/actions/workflows/ci.yml)
 
 **YamLMS** is a Learning Management System for organisations that need to deliver, track, and report on workforce or customer training. It's aimed at high-compliance environments such as **aged care, NDIS providers, and educational institutions**, while remaining suitable for any business that provides training. Built on **Laravel 12**, it covers learner progress tracking, certification, admin management, and online course sales.
 
